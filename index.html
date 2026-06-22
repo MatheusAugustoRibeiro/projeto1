@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal da Biologia</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f9f4;
+            color: #333;
+        }
+        header {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        nav {
+            background-color: #1b5e20;
+            display: flex;
+            justify-content: center;
+            padding: 0.5rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            margin: 0 0.5rem;
+            border-radius: 4px;
+        }
+        nav a:hover {
+            background-color: #388e3c;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-top: 5px solid #2e7d32;
+        }
+        .card h3 {
+            color: #2e7d32;
+            margin-top: 0;
+        }
+        footer {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌿 Desvendando a Biologia</h1>
+        <p>O estudo da vida, dos organismos e do nosso ecossistema.</p>
+    </header>
+
+    <nav>
+        <a href="#introducao">Início</a>
+        <a href="#temas">Grandes Temas</a>
+        <a href="#sobre">Sobre</a>
+    </nav>
+
+    <div class="container">
+        <section id="introducao">
+            <h2>Bem-vindo ao mundo da Ciência Viva!</h2>
+            <p>A Biologia é a ciência natural que estuda a vida e os organismos vivos, incluindo sua estrutura genética, molecular, evolução e interações com o meio ambiente.</p>
+        </section>
+
+        <section id="temas">
+            <h2>Principais Áreas de Estudo</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>🧬 Genética</h3>
+                    <p>Estudo dos genes, da hereditariedade e de como as características são passadas de geração em geração.</p>
+                </div>
+                <div class="card">
+                    <h3>🌍 Ecologia</h3>
+                    <p>Análise das relações entre os seres vivos e o ambiente em que vivem, focando na preservação do planeta.</p>
+                </div>
+                <div class="card">
+                    <h3>🔬 Citologia</h3>
+                    <p>O estudo das células, suas funções, estruturas e a base de toda a vida orgânica.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <br><br><br> <footer>
+        <p>Criado com 🌱 no GitHub Pages</p>
+    </footer>
+
+</body>
+</html>
